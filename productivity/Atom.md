@@ -8,3 +8,4 @@ https://atom.io/
 
 # Use:
 I started using Atom January 4, 2019 
+- Git integrated
