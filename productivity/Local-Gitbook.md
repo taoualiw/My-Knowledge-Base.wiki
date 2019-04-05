@@ -1,7 +1,7 @@
 # Creating a local wiki using Gitbook
 
 ## How to Install ?
-1. Install [Node.js](./Nodejs.md)(v4.0.0 and above is recommended), to find the directory where npm packages are installed:
+1. Install [Node.js](./Nodejs)(v4.0.0 and above is recommended), to find the directory where npm packages are installed:
   ```
   $ npm root -g
   /usr/local/lib/node_modules
