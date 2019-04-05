@@ -1,1 +1,11 @@
 # Data Science Notes
+
+### Main Fields
+- [Data Collection](Data-Collection)
+- [Data Wrangling ](Data-Wrangling)
+- [Data Exploration](Data-Exploration)
+- [Data In Depth Analysis](Data-In-Depth-Analysis)
+- [Data Visualization](Data-Visualization)
+### Tools
+- [Programming](Programming)
+- [Statistics](Statistics)
