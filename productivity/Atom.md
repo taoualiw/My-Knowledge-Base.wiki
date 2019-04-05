@@ -1,6 +1,7 @@
-Coucou
+# ATOM : A hackable text editor for the 21st Century
+![](https://pbs.twimg.com/profile_images/614071524853616640/L7hkgWm7_400x400.png)
 
-![image](./Atom.jpeg)
+https://atom.io/
 
-
-<a href="url"><img src="./Atom.jpeg" align="left" height="48" width="48" ></a>.
+# Use:
+I started using atom January 4, 2019 
