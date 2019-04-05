@@ -1,4 +1,5 @@
 # Alfred 3 : Search and Browse https://www.alfredapp.com/
+An award-winning app for macOS : 
 * Launch applications and find files on your Mac or on the web. Alfred learns how you use your Mac and prioritises results.
 * Save countless hours by using hotkeys, keywords and customising how you want to search your Mac and activity history.
 * Jump in and browse, preview files and take action on them without lifting your fingers off the keyboard
