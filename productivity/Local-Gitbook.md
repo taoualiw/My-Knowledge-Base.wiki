@@ -1,8 +1,4 @@
-
-# Local Wiki - Gitbook
-
-Gitbook
-
+# Creating a local wiki using Gitbook
 
 ## How to Install ?
 1. Install [Node.js](./Nodejs.md)(v4.0.0 and above is recommended), to find the directory where npm packages are installed:
@@ -28,7 +24,7 @@ $ gitbook build
 ```
 ==> the links would not work because the browser can not deal with file:// links, so we need a virtual host
 
-3. Set local web server. The most prevalently used on the web is called [Apache HTTP Server](./Apache.md), commonly referred to simply as Apache.
+3. Set local web server. The most prevalently used on the web is called [Apache HTTP Server](Apache), commonly referred to simply as Apache.
 
 
 
