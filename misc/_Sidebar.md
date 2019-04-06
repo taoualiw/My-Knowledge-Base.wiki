@@ -9,7 +9,5 @@
 
 ### Personal
 - [Entertainment](Entertainment)
-- [Environmental Impact](Environmental-Impact)
 - [Good Habits](Good-Habits)
-- [Health](Health)
 - [How To](How-To)

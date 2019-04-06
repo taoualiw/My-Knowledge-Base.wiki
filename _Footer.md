@@ -1,3 +1,3 @@
-[[Home]] *|* [[About MKB|about]] *|*
-[[Computer Science|computer-science]] *|* [[Data Science|data-science]] *|* [[Productivity|productivity]] *|*
- [[ Misc|misc]].
+[[Home]] *|* [[About MKB|About]] *|*
+[[Computer Science|Computer-Science]] *|* [[Data Science|Data-Science]] *|* [[Productivity|Productivity]] *|*
+ [[ Misc|Misc]].

@@ -6,6 +6,7 @@
 - [Data Exploration](Data-Exploration)
 - [Data In Depth Analysis](Data-In-Depth-Analysis)
 - [Data Visualization](Data-Visualization)
-### Tools
+### Components
 - [Programming](Programming)
 - [Statistics](Statistics)
+- [Computational Thinking](Computational-Thinking)
