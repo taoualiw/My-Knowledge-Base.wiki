@@ -1,2 +1,2 @@
 # Movies
-* [My Letterboxd.com](https://letterboxd.com/JaneTexas/)
+* [Letterboxd.com](https://letterboxd.com/JaneTexas/)
