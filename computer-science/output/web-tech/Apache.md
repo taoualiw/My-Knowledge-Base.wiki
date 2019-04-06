@@ -20,37 +20,7 @@ $ apachectl -V | grep .conf
 ```
 $ mkdir ~/Sites/mySite
 ```
-- Put the notebook directory (my-directory) inside the local site folder
-- Uncomment the following line in the httpd.conf file
-```
-#Include /private/etc/apache2/extra/httpd-vhosts.conf
 
-```
-- Open the following files
-```
-/private/etc/apache2/extra/httpd-vhosts.conf
-```
-and inset the following code:
-```
-<VirtualHost *:80>
-  DocumentRoot "/Users/username/Sites/mySite/my-directory/_book"
-  ServerName local.mySite
-  # Set access permission
-  <Directory "/Users/username/Sites/mySite/my-directory/_book">
-    Require all granted
-  </Directory>
-</VirtualHost>
-```
-
-- Open up /etc/hosts and modify the first line buy adding the new local server name
-```
-127.0.0.1 localhost local.mySite
-```
-
-- Restart Apache
-```
-$ sudo apachectl restart
-```
 
 
 ## References

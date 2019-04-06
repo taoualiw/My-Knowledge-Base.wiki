@@ -11,8 +11,8 @@ Node
 
 ## How to Install ?
 
-1. Go https://nodejs.org/en/ ![Screen Shot 2019-02-25 at 4.47.05 PM](/assets/Screen%20Shot%202019-02-25%20at%204.47.05%20PM.png)
-2. Run Installer![Screen Shot 2019-02-25 at 4.47.30 PM](/assets/Screen%20Shot%202019-02-25%20at%204.47.30%20PM.png)
+1. Go https://nodejs.org/en/ ![](./assets/Screen%20Shot%202019-02-25%20at%204.47.05%20PM.png)
+2. Run Installer![Screen Shot 2019-02-25 at 4.47.30 PM](./assets/Screen%20Shot%202019-02-25%20at%204.47.30%20PM.png)
 3. Check Versions : node -v, npm -v
 
 ## References
