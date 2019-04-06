@@ -1,1 +1,1 @@
-* [Data Scraping](Data-Scraping-Crawling)
+* [Data Scraping vs Crawling](Data-Scraping-Crawling)
