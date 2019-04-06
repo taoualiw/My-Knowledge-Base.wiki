@@ -1,7 +1,7 @@
 # Data Scraping vs Crawling
 
 Web crawling
-: - aka Indexing, is used to index the information on different web sites using bots also known as crawlers.
+: - aka "indexing", is used to index the information on different web sites using bots also known as crawlers.
   - is the process of locating information on World Wide Web(WWW), indexing all the words in a document, adding them to a database, then following all hyper links and indexes and adds that information also to the database.
 
 Web scraping
