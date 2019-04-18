@@ -5,7 +5,7 @@ Properties
   - It is  useful to avoid over plotting in a scatterplot. If you have too many dots, the 2D density plot counts the number of observations within a particular area of the 2D space. This specific area can be a square or a hexagon (hexbin). You can also estimate a 2D kernel density estimation and represent it with contours
 
 Example:
-![](fig3.png)
+[[fig3.png|ALT TEXT]]
 
 
 
