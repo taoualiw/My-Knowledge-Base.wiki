@@ -13,7 +13,7 @@ Construction
   - The observations that are not marked as outliers are surrounded by a loop, the convex hull of the observations within the fence.
 
 
-![im ](./Bagplot.png)
+![im ](Bagplot.png)
 
 
 #### Python Code using rpy2 and aplpack R Library
