@@ -30,7 +30,7 @@ Examples for supervised classification : recognize someone based on tagged photo
 - [Outlier Rejection](outlier-detection)
 
 
-
+[[machine-learning.png | PLAIN TEXT]]
 
 #### References:
 - https://classroom.udacity.com/courses/ud120/
