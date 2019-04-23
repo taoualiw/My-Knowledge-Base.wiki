@@ -15,7 +15,7 @@
 2. [Features](features-engineering)
 3. Algorithms
     - [Classic (Shallow) Machine learning](classic-machine-learning)
-    [[classic-machine-learning.png | PLAIN TEXT]]
+
     - [Deep (hierarchical) Machine Learing](deep-learning)
 
 4. [Evaluation](evaluation)
