@@ -1,0 +1,12 @@
+# Business Analytics
+  - Data visualization and reporting techniques
+    - Qlik Sense and QlikView
+    - D3.js
+    - Tableau
+    - InfoVis
+    - IBM ManyEyes
+  - Experimentation and AB test
+  - Metrics Design
+    - Design goal metrics and counter metrics
+    - Diagnostic analysis on metric changes
+  - soft skills communication and product design 

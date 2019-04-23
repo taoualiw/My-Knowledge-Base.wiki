@@ -1,3 +1,0 @@
-* Descriptive Statistics
-* Distributions
-* Inference

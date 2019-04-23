@@ -1,0 +1,7 @@
+- Stem-and-Leaf Graphs (Stemplots), Line Graphs, and Bar Graphs
+- Histograms, Frequency Polygons, and Time Series Graphs
+- Measures of the Location of the Data
+- Box Plots
+- Measures of the Center of the Data
+- Skewness and the Mean, Median, and Mode
+- Measures of the Spread of the Data

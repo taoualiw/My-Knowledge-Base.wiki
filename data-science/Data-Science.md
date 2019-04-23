@@ -1,12 +1,11 @@
 # Data Science Notes
-
-### Main Fields
+- [Data Science Prerequisites](ds-prerequisites)
 - [Data Collection](Data-Collection)
 - [Data Wrangling ](Data-Wrangling)
 - [Data Exploration](Data-Exploration)
-- [Data In Depth Analysis](Data-In-Depth-Analysis)
 - [Data Visualization](Data-Visualization)
-### Components
-- [Programming](Programming)
-- [Statistics](Statistics)
-- [Computational Thinking](Computational-Thinking)
+- [Data Advanced Analysis](Data-In-Depth-Analysis)
+- [Big Data and Distributed Data Systems](distributed-data-systems)
+- [Business Analytics](business-analytics)
+- [Data Science Toolbox](datascience-toolbox)
+- [Fields of Application](data-science-fields)

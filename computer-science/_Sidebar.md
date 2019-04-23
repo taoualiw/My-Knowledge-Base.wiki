@@ -1,20 +1,32 @@
 [**HOME**](Home) » [**Computer Science Notes**](about)
 
-### Basics
-- [Algorithms](Algorithms)
-- [Computation Theory](Computation-Theory)
+### Programming Fundamentals
+- [Computation Theory](computation-theory)
 - [Data Structures](Data-Structures)
-- [Mathematical Foundations](Mathematical-Foundations)
-- [File formats](File-Formats)
-### Programming
-- [Programming Languages](Programming-Languages)
-- [Databases Information Retrieval](Databases)
-- [Operating System](Operating-System)
-- [Development Platforms](Development-Platforms)
+- [Algorithms Design](algorithms-types)
+- [Basic Algorithms](basic-algorithms)
+- Program Testing and Verifying
+### Database Systems
+- [Databases](databases)
 
-### Output
-- [Artificial Intelligence](Artificial-Intelligence)
-- [Graphics](Graphics)
-- [Scientific Computing](Scientific-Computing)
-- [Software Engineering](Software-Engineering)
-- [Web Tech](Web-Tech)
+### Programming Languages
+- [Python](Python)
+- Java
+- C/C++
+- Matlab
+- R
+
+### Development Platforms
+- [Jupyter ](Jupyter)
+- [Nodejs](Nodejs)
+
+### General Development Skills
+- [Git](Git)
+- [Jupyter Notebook/Lab](Jupyter)
+- [Atom](Atom)
+
+### File Formats
+- [Markdown](Markdown)
+### Operating Systems
+- [MacOS](macos)
+- Linux
