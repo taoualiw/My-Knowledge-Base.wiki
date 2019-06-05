@@ -10,7 +10,7 @@ Used :
   - Linux
   - Azure
   - Scikit-learn
-
+  - TensorFlow, Keras
 To explore :
   - noSQL
   - Hadoop Platform.
@@ -20,4 +20,4 @@ To explore :
   - Hive
   - Scala
   - AWS
-  - Tensorflow
+  - PyTorch (similar to raw TensorFlow without Keras)

@@ -1,2 +1,5 @@
+# Data Scaling
 
-Important : outliers mess up scaling
+* Centering scaler
+* Min Max Scaler
+* [Standard Scaler](standard-scaler)

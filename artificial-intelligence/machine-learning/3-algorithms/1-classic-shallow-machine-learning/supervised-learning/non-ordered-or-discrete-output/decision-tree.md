@@ -19,8 +19,9 @@ Entropy definition: measure of impurity in a bunch of samples
 
 
 
-
+See also [Random Forest](random-forest)
 
 
 #### References:
 - https://classroom.udacity.com/courses/ud120/
+- https://www.quora.com/How-would-you-explain-Random-Forest-to-a-non-technical-person
